@@ -28,6 +28,8 @@ Un teclado ve todo lo que escribes. Teklado está hecho para que eso no salga de
 | Micrófono | Dictado, solo mientras dictas | Sí |
 | Contactos | Sugerir nombres. Se leen en memoria, sin copiarlos | Sí |
 
+Todos los detalles, en la **[política de privacidad](https://ferlagod.github.io/Teklado/)**.
+
 ## Funciones
 
 Estado: ✅ comprobado en un Pixel 8 · 🧪 hecho, pendiente de probar en un móvil · ⚠️ parcial
