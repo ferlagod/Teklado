@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell-checker xmlns:android="http://schemas.android.com/apk/res/android"
+    android:label="@string/spell_name" android:settingsActivity="com.ferlagod.teklado.settings.SettingsActivity">
+    <subtype android:subtypeLocale="de" />
+    <subtype android:subtypeLocale="bg" />
+    <subtype android:subtypeLocale="cs" />
+    <subtype android:subtypeLocale="hr" />
+    <subtype android:subtypeLocale="da" />
+    <subtype android:subtypeLocale="sk" />
+    <subtype android:subtypeLocale="sl" />
+    <subtype android:subtypeLocale="es" />
+    <subtype android:subtypeLocale="et" />
+    <subtype android:subtypeLocale="fi" />
+    <subtype android:subtypeLocale="fr" />
+    <subtype android:subtypeLocale="el" />
+    <subtype android:subtypeLocale="hu" />
+    <subtype android:subtypeLocale="en" />
+    <subtype android:subtypeLocale="ga" />
+    <subtype android:subtypeLocale="it" />
+    <subtype android:subtypeLocale="lv" />
+    <subtype android:subtypeLocale="lt" />
+    <subtype android:subtypeLocale="mt" />
+    <subtype android:subtypeLocale="nl" />
+    <subtype android:subtypeLocale="pl" />
+    <subtype android:subtypeLocale="pt" />
+    <subtype android:subtypeLocale="ro" />
+    <subtype android:subtypeLocale="sv" />
+    <subtype android:subtypeLocale="lb" />
+    <subtype android:subtypeLocale="tr" />
+    <subtype android:subtypeLocale="ca" />
+    <subtype android:subtypeLocale="gl" />
+    <subtype android:subtypeLocale="eu" />
+    <subtype android:subtypeLocale="oc" />
+    <subtype android:subtypeLocale="fy" />
+    <subtype android:subtypeLocale="se" />
+</spell-checker>
